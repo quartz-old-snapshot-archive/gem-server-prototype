@@ -1,0 +1,10 @@
+[package]
+name = "gem-server"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+autobins = false
+
+[[bin]]
+name = "gem-server"
+path = "src/host.rs"
