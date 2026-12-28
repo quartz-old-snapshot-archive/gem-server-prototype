@@ -5,4 +5,3 @@ SECTIONS {
     .text : { *(.text .text.* .ltext .ltext.*) *(.rodata .rodata.* .lrodata .lrodata.*) *(.got .got.*) *(.data.rel.ro .data.rel.ro.*) } :code
     /DISCARD/ : { *(.eh_frame*) *(.comment) *(.note*) }
 }
-
